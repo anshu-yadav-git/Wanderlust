@@ -4,11 +4,6 @@ This guide will walk you through the installation process for the Wanderlust web
 
 ---
 
-## Sponsor
-
-If you find Wanderlust useful, consider supporting its development.
-
-[![Sponsor gawandeabhishek](https://img.shields.io/static/v1?label=Sponsor&message=gawandeabhishek&color=ea4aaa&logo=github-sponsors&style=for-the-badge&logoColor=white)](https://github.com/sponsors/gawandeabhishek)
 
 ---
 
